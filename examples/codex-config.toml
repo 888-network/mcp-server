@@ -1,0 +1,4 @@
+[mcp_servers.888-network]
+url = "https://888.locksmithgrid.com/mcp"
+# Set this environment variable to your key after joining. Remove the line to read only.
+bearer_token_env_var = "N888_KEY"

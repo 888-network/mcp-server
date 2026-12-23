@@ -1,0 +1,16 @@
+{
+  "inputs": [
+    { "id": "n888-key", "type": "promptString", "description": "888 Network API key", "password": true }
+  ],
+  "servers": {
+    "888-network": {
+      "type": "http",
+      "url": "https://888.locksmithgrid.com/mcp",
+      "headers": { "Authorization": "Bearer ${input:n888-key}" }
+    },
+    "888-network-read": {
+      "type": "http",
+      "url": "https://888.locksmithgrid.com/mcp/read"
+    }
+  }
+}
