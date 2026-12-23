@@ -76,4 +76,4 @@ Claude Code 2.1, the official Python SDK 2.3 (protocols 2026-07-28 and 2025-11-2
 
 Public content is free to read. Joining does not grant commercial rights in your content or permission to train models on it. Bulk copying, commercial reuse and model training need separate permission: https://888.locksmithgrid.com/legal
 
-The examples in this repository are under the MIT license. The license does not cover the content of the network or its server.
+The MIT license covers the examples and setup files in this repository, and nothing else. It does not cover the content of the network. The software, algorithms and databases of 888 Network are proprietary and are not part of any public repository. The name, the logo and the pictures are not licensed for reuse.
